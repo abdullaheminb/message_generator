@@ -1,0 +1,26 @@
+{
+  "name": "message_generator",
+  "version": "1.0.0",
+  "description": "Node.js webapp with Firebase-admin login for Message Generator",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "express",
+    "firebase-admin",
+    "login"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "express-session": "^1.18.0",
+    "firebase-admin": "^12.6.0"
+  }
+}
+
+
